@@ -6,12 +6,14 @@
 ## Структура проекта
 
 ```
-main.cpp (единый файл)
-├── struct Entry (базовый класс)
-├── struct Directory : Entry (контейнер)
-├── struct SingleFile : Entry (однострочный файл)
-├── struct MultiFile : Entry (многострочный файл)
-└── struct Terminal (обработка команд)
+.
+├── main.cpp (исходный код)
+│   ├── struct Entry (базовый класс)
+│   ├── struct Directory : Entry (контейнер)
+│   ├── struct SingleFile : Entry (однострочный файл)
+│   ├── struct MultiFile : Entry (многострочный файл)
+│   └── struct Terminal (обработка команд)
+└── Makefile (сценарий автоматической сборки)
 ```
 
 ## Компиляция и запуск
